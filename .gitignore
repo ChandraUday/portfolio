@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+*.log
+.env.local
+.env*.local
+.DS_Store
+.vercel
+*.tsbuildinfo
+
+# Local scratch / backup
+New folder/
+New folder.zip
+portfolio-2.0-main/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Build plan / design docs (local only)
+Portfolio_Build_Plan_v3_Final.md
+Portfolio_Build_Plan_with_Stitch.md
